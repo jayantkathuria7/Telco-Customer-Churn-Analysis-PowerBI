@@ -73,11 +73,11 @@ This project presents an interactive Power BI dashboard analyzing customer churn
 
 ### 📷 Screenshots
 
-You can include your visuals like these:
-
-| Dashboard Page 1                                          | Dashboard Page 2                                          |
-| --------------------------------------------------------- | --------------------------------------------------------- |
-| ![Dashboard1](./4e07d7f5-d2a6-4883-a25b-877911ab1566.png) | ![Dashboard2](./bee0fc47-f24f-4ddd-8fbe-d5a162da1d4e.png) |
+| Dashboard Page 1                                          |                            
+| ------------------------------------------------------------------------------------------------------------------ |
+![Dashboard1](https://github.com/jayantkathuria7/Telco-Customer-Churn-Analysis-PowerBI/blob/main/Dashboard%201.png)
+| Dashboard Page 2                                          |  
+|![Dashboard2](https://github.com/jayantkathuria7/Telco-Customer-Churn-Analysis-PowerBI/blob/main/Dashboard%202.png) |
 
 
 ---
