@@ -11,11 +11,13 @@
 [![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B?logo=streamlit)](https://streamlit.io/)
 
 
-## 🎬 Demo
+## 🎬 Live Demo
+### 🔗 Try the App
 
-<!-- ### Customer Churn Prediction App
+👉 **[Launch the Streamlit App](https://telcochurn-predictor.streamlit.app/)**
 
-![Streamlit Demo](assets/streamlit_demo.gif) -->
+### 🎬 App Demo
+![Streamlit Demo](assets/streamlit_demo.gif)
 
 ### Power BI Dashboard
 
