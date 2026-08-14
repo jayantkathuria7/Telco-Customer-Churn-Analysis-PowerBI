@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from config.defaults import CHURN_THRESHOLD
 from src.pipelines.predict import load_model, predict_churn
-from models.explain import get_top_contributors
+from src.models.explain import get_top_contributors
 
 @st.cache_resource
 def get_model():
