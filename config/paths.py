@@ -1,0 +1,26 @@
+from pathlib import Path
+import os
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+DATA_DIR = PROJECT_ROOT / "data"
+RAW_DATA_DIR = DATA_DIR / "raw"
+PROCESSED_DATA_DIR = DATA_DIR / "processed"
+
+REPORTS_DIR = PROJECT_ROOT / "reports"
+FIGURES_DIR = REPORTS_DIR / "figures"
+EDA_FIGURES_DIR = FIGURES_DIR / "eda"
+MODEL_PERFORMANCE_FIGURES_DIR = FIGURES_DIR / "model_performance"
+EXPLAINABILITY_FIGURES_DIR = FIGURES_DIR / "explainability"
+
+MODELS_DIR = PROJECT_ROOT / "models"
+CURRENT_MODEL_DIR = MODELS_DIR / "current"
+ARCHIVED_MODELS_DIR = MODELS_DIR / "archive"
+MODELS_METADATA_FILE = MODELS_DIR / "models_metadata.json"
+
+ARTIFACTS_DIR = PROJECT_ROOT / "artifacts"
+
+for dir in [DATA_DIR, RAW_DATA_DIR, PROCESSED_DATA_DIR, REPORTS_DIR, FIGURES_DIR, 
+            EDA_FIGURES_DIR, MODEL_PERFORMANCE_FIGURES_DIR, EXPLAINABILITY_FIGURES_DIR,
+            MODELS_DIR, CURRENT_MODEL_DIR, ARCHIVED_MODELS_DIR, ARTIFACTS_DIR]:
+    os.makedirs(dir, exist_ok=True)

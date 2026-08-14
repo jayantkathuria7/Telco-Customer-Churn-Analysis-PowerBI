@@ -1,0 +1,8 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,numAdminTickets,numTechTickets
+8421-RJXLP,Male,0,Yes,No,5,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,61.4,307.0,1,0
+5938-TYQMW,Female,0,No,No,42,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Bank transfer (automatic),74.8,3141.6,0,1
+1864-WLKPN,Male,1,No,No,3,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,94.25,282.75,0,2
+7150-HMNQC,Female,0,Yes,Yes,58,No,No phone service,DSL,Yes,Yes,Yes,Yes,No,No,One year,No,Credit card (automatic),48.9,2836.2,0,0
+9283-FJTVB,Female,1,No,No,10,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,105.6,1056.0,2,1
+4706-KQAZR,Male,0,Yes,Yes,24,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,No,Credit card (automatic),88.3,2119.2,0,1
+6314-ZPELU,Female,0,No,Yes,30,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Two year,No,Mailed check,69.95,2098.5,1,0
