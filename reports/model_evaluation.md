@@ -40,10 +40,10 @@ At the default classification threshold of **0.50**, the tuned Random Forest ach
 
 | Metric   |       Score |
 | -------- | ----------: |
-| Recall   |   **79.5%** |
-| F1-score |   **72.1%** |
+| Recall   |   **83.9%** |
+| F1-score |   **73.0%** |
 
-It also maintained strong performance for the **Not Churn** class, including **92.3% precision**.
+It also maintained strong performance for the **Not Churn** class, including **93.5% precision**.
 
 ---
 
@@ -55,8 +55,8 @@ The confusion matrices provided additional insight into how the models handled a
 
 At the default threshold of 0.50, Random Forest:
 
-* Correctly identified **370 churners**
-* Produced **94 false negatives**
+* Correctly identified **390 churners**
+* Produced **75 false negatives**
 * Had the lowest number of false negatives among the evaluated models
 * Maintained strong performance on the Not Churn class
 
@@ -101,10 +101,10 @@ Lowering the threshold to **0.35** makes the model more sensitive to potential c
 
 This resulted in:
 
-* **370 → 421** correctly identified churners
-* **95 → 44** false negatives
-* Approximately **54% reduction in false negatives**
-* Increased false positives: **192 → 288**
+* **390 → 427** correctly identified churners
+* **75 → 38** false negatives
+* Approximately **49% reduction in false negatives**
+* Increased false positives: **213 → 316**
 
 For this project, the increase in false positives was considered an acceptable trade-off because the primary objective is to identify customers who may churn.
 
@@ -134,21 +134,20 @@ After threshold optimization, the final model achieved:
 
 | Metric    | Overall Score |
 | --------- | ---------: |
-| Accuracy  |  **84.0%** |
-| Precision |  **79.0%** |
-| Recall    |  **83.5%** |
-| F1-score  |  **80.0%** |
-| ROC-AUC   |  **90.9%** |
+| Accuracy  |  **80.0%** |
+| Precision |  **57.0%** |
+| Recall    |  **92.0%** |
+| F1-score  |  **71.0%** |
+| ROC-AUC   |  **91.2%** |
 
 The increase in True Negatives compared with the default 0.50 threshold demonstrates the impact of treating the classification threshold as a business decision rather than simply using the default value.
-
 ---
 
 ## 📌 Conclusion
 
 The evaluation process resulted in a **tuned Random Forest with a 0.35 classification threshold** as the final churn prediction model.
 
-The selection was driven by the project's primary objective: **identify as many potential churners as possible while maintaining a reasonable level of false positives**.
+The selection was driven by the project's primary objective: **identify as many potential churners as possible while maintaining a reasonable level of false positives**. This resulted in a strong churn recall of 92%, meaning the model successfully identifies the majority of customers who are likely to churn, while achieving a churn precision of 57%.
 
 This model is subsequently used by the prediction pipeline and explained using SHAP and other feature-importance techniques.
 
